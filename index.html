@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d1f1a" />
+    <title>Jogo da Cobrinha</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div>
+            <p>Cobrinha</p>
+            <span>Arcade</span>
+          </div>
+        </div>
+
+        <div class="scores" aria-label="Pontuação">
+          <div class="score-box">
+            <span>Pontos</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="score-box">
+            <span>Melhor</span>
+            <strong id="best">0</strong>
+          </div>
+        </div>
+      </header>
+
+      <section class="game-card" aria-label="Área do jogo">
+        <canvas id="game" width="600" height="600"></canvas>
+        <div id="overlay" class="overlay">
+          <div class="overlay-content">
+            <div class="snake-icon" aria-hidden="true">
+              <span class="eye"></span>
+            </div>
+            <h1 id="overlayTitle">Pronto?</h1>
+            <p id="overlayText">Use as setas ou WASD para começar</p>
+            <button id="startButton" type="button">Começar</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="controls" aria-label="Controles">
+        <button class="control up" data-direction="up" aria-label="Mover para cima">▲</button>
+        <button class="control left" data-direction="left" aria-label="Mover para esquerda">◀</button>
+        <button class="control down" data-direction="down" aria-label="Mover para baixo">▼</button>
+        <button class="control right" data-direction="right" aria-label="Mover para direita">▶</button>
+      </div>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
